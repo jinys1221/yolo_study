@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b7ff5092-3608-4e23-995b-943258700b16" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Solutions/Object Blurring/Blurring.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Export/export.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Export/test.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../Deep Learning study/02_CNN/.ipynb_checkpoints/README-checkpoint.md" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../Deep Learning study/02_CNN/README.md" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../Deep Learning study/04_MLP/.ipynb_checkpoints/README-checkpoint.md" beforeDir="false" />
@@ -14,7 +15,6 @@
       <change beforePath="$PROJECT_DIR$/../OpenCV study/open source/Object_counter_yoloV5" beforeDir="false" afterPath="$PROJECT_DIR$/../OpenCV study/open source/Object_counter_yoloV5" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cvat" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,6 +46,9 @@
     "Python.Blurring.executor": "Run",
     "Python.Distance Calculation.executor": "Run",
     "Python.asd.executor": "Run",
+    "Python.export.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.test2.executor": "Run",
     "Python.ㅁ.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
